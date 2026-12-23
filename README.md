@@ -18,7 +18,7 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 
 ## 🛠️ Top Skills
 
-- **Programming Languages:** Python, C#, Java, SQL, PHP, JavaScript, HTML, CSS
+- **Programming Languages:** Python, C#, Java, SQL, PHP, JavaScript, HTML, CSS; C and C++ (basics from my B.Sc.)
 - **Python Libraries:** Requests, BeautifulSoup, lxml, Selenium WebDriver, Pandas, Flask, Jinja2, WTForms, pdfplumber
 - **AI & LLM:** Google Gemini API, prompt design, structured JSON output, JSON Schema validation, MCP server (Python SDK), Claude Code
 - **Automation:** n8n, Docker and Docker Compose, MQTT (Mosquitto, paho-mqtt), Google Sheets API, REST API integration
