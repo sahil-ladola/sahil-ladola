@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 - **Location:** Albstadt, Germany
 - **Nationality:** Indian
 - **Currently:** M.Sc. Industrial Artificial Intelligence at Hochschule Albstadt-Sigmaringen
-- **Looking for:** A Werkstudent position or internship in Python development, data engineering or applied AI
+- **Looking for:** A Werkstudent position or internship in Python automation or applied AI
 - **Contact:**  
   - 📧 [sahilladola.1873@gmail.com](mailto:sahilladola.1873@gmail.com)  
   - [LinkedIn: Sahil Ladola](https://linkedin.com/in/sahil-ladola)
@@ -18,10 +18,10 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 
 ## 🛠️ Top Skills
 
-- **Programming Languages:** Python, C#, Java, SQL, PHP, JavaScript, HTML, CSS, C, C++
-- **Python Libraries:** Requests, BeautifulSoup, lxml, Selenium WebDriver, Pandas, NumPy, Flask, Jinja2, WTForms, pdfplumber
-- **AI & LLM:** Google Gemini API, prompt design, structured JSON output, JSON Schema validation
-- **Automation:** n8n, Docker (self-hosted), Google Sheets API, REST API integration
+- **Programming Languages:** Python, C#, Java, SQL, PHP, JavaScript, HTML, CSS
+- **Python Libraries:** Requests, BeautifulSoup, lxml, Selenium WebDriver, Pandas, Flask, Jinja2, WTForms, pdfplumber
+- **AI & LLM:** Google Gemini API, prompt design, structured JSON output, JSON Schema validation, MCP server (Python SDK), Claude Code
+- **Automation:** n8n, Docker and Docker Compose, MQTT (Mosquitto, paho-mqtt), Google Sheets API, REST API integration
 - **Web & Mobile:** ASP.NET Web Forms, Flask, JSP, Bootstrap, Android (Java, Kotlin)
 - **Data Storage:** SQL Server, MySQL, SQLite, ADO.NET, JDBC
 - **Data Visualization:** Dash, Plotly
@@ -34,8 +34,8 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 
 | Project | Description | Technologies |
 | ------- | ----------- | ------------ |
-| **[Technical Datasheet Extractor](https://github.com/sahil-ladola/datasheet-extractor)** | Pulls a fixed set of specifications out of industrial sensor PDF datasheets with the Gemini API, validates and normalises units, and stores them in a queryable SQLite table; 27 offline pytest tests run in GitHub Actions | Python, Gemini API, pdfplumber, pytest, SQLite, Dash, GitHub Actions |
-| **[Mini Smart Factory](https://github.com/sahil-ladola/mini-smart-factory)** *(in progress)* | End-to-end Industrial AI line: simulated machines stream sensor data over MQTT into SQLite and a Power BI OEE dashboard; failure prediction on real MetroPT-3 compressor data and an LLM shift-supervisor assistant to follow | Python, MQTT, SQLite, Power BI, scikit-learn, FastAPI, Docker, LangGraph |
+| **[Technical Datasheet Extractor](https://github.com/sahil-ladola/datasheet-extractor)** | Pulls a fixed set of specifications out of industrial sensor PDF datasheets with the Gemini API, validates and normalises units, and stores them in a queryable SQLite table; an MCP server lets Claude search the stored sensors; 29 offline pytest tests run in GitHub Actions | Python, Gemini API, MCP, pdfplumber, pytest, SQLite, Dash, GitHub Actions |
+| **[Mini Smart Factory](https://github.com/sahil-ladola/mini-smart-factory)** *(in progress)* | Working so far: a simulator for three machines that run, fail and get repaired, and sends JSON messages over MQTT to a Mosquitto broker in Docker. Planned: storage in SQLite, a Power BI dashboard for OEE, failure prediction and an LLM assistant | Python, MQTT, Docker Compose, Pandas, Matplotlib |
 | **[LinkedIn Job Alerts → Google Sheet](https://github.com/sahil-ladola/linkedin-job-alerts)** | n8n workflow that turns LinkedIn job-alert emails into a deduplicated Google Sheet, with one batched Gemini call per run to sort each job into a lane and a keep/skip verdict | n8n, Docker, Gmail API, Google Sheets API, Gemini API, JavaScript |
 | **[FOODIVE – Online Restaurant Ordering System (ASP.Net)](https://github.com/sahil-ladola/Online-Restaurant-Food-Order-System-ASP.NET)** | 81-page web app with customer, restaurant-manager and admin areas: cart and checkout, e-mail OTP verification, hashed passwords and Razorpay test payments | ASP.NET Web Forms, C#, SQL Server, Bootstrap |
 | **Sports Tools Management ([ASP.Net](https://github.com/sahil-ladola/Sports-Tools-Management-ASP.NET) & [JSP](https://github.com/sahil-ladola/Sports-Tools-Management-JSP))** | Equipment lending for registered members, with stock checks on check-out and stock restored on check-in; built twice, in ASP.NET and in JSP | ASP.NET, C#, SQL Server, JSP, JDBC, MySQL |
@@ -67,19 +67,19 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 
 - **Master of Science: E-Government**  
   *University of Koblenz, Germany (04.2025 – 09.2026)*  
-  - Big Data, Web Retrieval, Network Theory and Dynamic Systems, Jakarta EE Web Applications, IT Management, Enterprise Architecture
+  - Enterprise Architecture, Big Data, Network Theory and Dynamic Systems, Foundations of Administrative Informatics, Special Topics in Information Systems
   - Left the programme for a specialised AI Master's that builds on my data and Python background
 
 - **Bachelor of Science: Information Technology (Integrated M.Sc. IT)**  
   *Uka Tarsadia University, India (07.2020 – 06.2023)* – CGPA 8.33/10  
-  - Data Structures, Software Development, Web Development, Databases, Linux and Shell Programming, Network and Information Security, Software Project Management
+  - Data Structures, Software Development, Web Development, Databases, Linux and Shell Programming, Cyber Security, Software Project Management
 
 ---
 
 ## 🗣️ Linguistic Skills
 
 - **English:** Fluent
-- **Deutsch (German):** A2–B1 (learning B1)
+- **Deutsch (German):** A2, working towards B1
 - **Hindi:** Fluent
 - **Gujarati:** Native
 
