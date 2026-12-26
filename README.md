@@ -20,7 +20,7 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 
 - **Programming Languages:** Python, C#, Java, SQL, PHP, JavaScript, HTML, CSS; C and C++ (basics from my B.Sc.)
 - **Python Libraries:** Requests, BeautifulSoup, lxml, Selenium WebDriver, Pandas, Flask, Jinja2, WTForms, pdfplumber
-- **AI & LLM:** Google Gemini API, prompt design, structured JSON output, JSON Schema validation, MCP server (Python SDK), Claude Code
+- **AI & LLM:** Google Gemini API, prompt design, structured JSON output, JSON Schema validation, MCP server (Python SDK), Claude Code (custom skills, hooks)
 - **Automation:** n8n, Docker and Docker Compose, MQTT (Mosquitto, paho-mqtt), Google Sheets API, REST API integration
 - **Web & Mobile:** ASP.NET Web Forms, Flask, JSP, Bootstrap, Android (Java, Kotlin)
 - **Data Storage:** SQL Server, MySQL, SQLite, ADO.NET, JDBC
@@ -34,7 +34,7 @@ Welcome to my GitHub profile! I am an M.Sc. Industrial Artificial Intelligence s
 
 | Project | Description | Technologies |
 | ------- | ----------- | ------------ |
-| **[Technical Datasheet Extractor](https://github.com/sahil-ladola/datasheet-extractor)** | Pulls a fixed set of specifications out of industrial sensor PDF datasheets with the Gemini API, validates and normalises units, and stores them in a queryable SQLite table; an MCP server lets Claude search the stored sensors; 29 offline pytest tests run in GitHub Actions | Python, Gemini API, MCP, pdfplumber, pytest, SQLite, Dash, GitHub Actions |
+| **[Technical Datasheet Extractor](https://github.com/sahil-ladola/datasheet-extractor)** | Pulls a fixed set of specifications out of industrial sensor PDF datasheets with the Gemini API, validates and normalises units, and stores them in a queryable SQLite table; an MCP server lets Claude search the stored sensors; an accuracy check compares the results with values checked in the PDFs; 43 offline pytest tests run in GitHub Actions | Python, Gemini API, MCP, pdfplumber, pytest, SQLite, Dash, GitHub Actions |
 | **[Mini Smart Factory](https://github.com/sahil-ladola/mini-smart-factory)** *(in progress)* | Working so far: a simulator for three machines that run, fail and get repaired, and sends JSON messages over MQTT to a Mosquitto broker in Docker. Planned: storage in SQLite, a Power BI dashboard for OEE, failure prediction and an LLM assistant | Python, MQTT, Docker Compose, Pandas, Matplotlib |
 | **[LinkedIn Job Alerts → Google Sheet](https://github.com/sahil-ladola/linkedin-job-alerts)** | n8n workflow that turns LinkedIn job-alert emails into a deduplicated Google Sheet, with one batched Gemini call per run to sort each job into a lane and a keep/skip verdict | n8n, Docker, Gmail API, Google Sheets API, Gemini API, JavaScript |
 | **[FOODIVE – Online Restaurant Ordering System (ASP.Net)](https://github.com/sahil-ladola/Online-Restaurant-Food-Order-System-ASP.NET)** | 81-page web app with customer, restaurant-manager and admin areas: cart and checkout, e-mail OTP verification, hashed passwords and Razorpay test payments | ASP.NET Web Forms, C#, SQL Server, Bootstrap |
